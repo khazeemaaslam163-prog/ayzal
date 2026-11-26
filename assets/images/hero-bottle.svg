@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520">
+<path d="M60 150 C150 60 260 70 330 40" fill="none" stroke="#4E5A1E" stroke-width="7" stroke-linecap="round"/>
+<g fill="#6B7A2E"><ellipse cx="120" cy="100" rx="42" ry="13" transform="rotate(-35 120 100)"/><ellipse cx="185" cy="82" rx="44" ry="13" transform="rotate(25 185 82)"/><ellipse cx="250" cy="60" rx="42" ry="12" transform="rotate(-20 250 60)"/><ellipse cx="300" cy="70" rx="38" ry="11" transform="rotate(35 300 70)"/></g>
+<g fill="#2F3A12"><ellipse cx="150" cy="130" rx="17" ry="23"/><ellipse cx="228" cy="104" rx="16" ry="22"/></g>
+<ellipse cx="146" cy="122" rx="4" ry="6" fill="#7E8C45"/>
+<rect x="232" y="150" width="56" height="34" rx="6" fill="#1F2A14"/>
+<rect x="240" y="184" width="40" height="40" fill="#B5BE87"/>
+<path d="M240 224 C240 260 180 270 180 320 L180 470 C180 490 195 500 215 500 L305 500 C325 500 340 490 340 470 L340 320 C340 270 280 260 280 224Z" fill="#C98A1E"/>
+<path d="M196 330 L196 470 C196 480 204 486 214 486 L228 486 L228 330Z" fill="#E0A940" opacity="0.7"/>
+<rect x="195" y="350" width="130" height="96" rx="10" fill="#FBF8F1"/>
+<text x="260" y="390" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="24" fill="#1F2A14" letter-spacing="2">AYZAL</text>
+<text x="260" y="414" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4A5A2B" letter-spacing="3">EXTRA VIRGIN</text>
+<text x="260" y="430" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4A5A2B" letter-spacing="3">OLIVE OIL</text>
+<path d="M390 300 C390 300 370 330 370 345 C370 357 379 366 390 366 C401 366 410 357 410 345 C410 330 390 300 390 300Z" fill="#C98A1E"/>
+<path d="M410 420 C410 420 398 438 398 447 C398 454 403 459 410 459 C417 459 422 454 422 447 C422 438 410 420 410 420Z" fill="#D99A2B"/>
+</svg>
